@@ -1,11 +1,6 @@
 {
   "covers": [
     {
-      "name": "covers-01",
-      "src": "./covers-01.webp",
-      "position": "center"
-    },
-    {
       "name": "covers-02",
       "src": "./covers-02.webp",
       "position": "center"
