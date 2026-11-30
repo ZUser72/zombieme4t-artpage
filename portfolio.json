@@ -24,6 +24,11 @@
       "name": "covers-05",
       "src": "./covers-05.webp",
       "position": "50% 39%"
+    },
+    {
+      "name": "furry-16",
+      "src": "./furry-16.webp",
+      "position": "58% 28%"
     }
   ],
   "price": "Portrait | Sketch $7 | Colored Sketch $10 | Full $12–$20\nHalf | Sketch $12 | Colored Sketch $15–$20 | Full $25–$35\nFull | Sketch $25 | Colored Sketch $30–$40 | Full $45–$55\nOptions | Complex background +$20 | Additional character +70% of price\nNSFW | Individual price",
@@ -67,6 +72,7 @@
     "furry": {
       "thumbnail": "./furry-01.webp",
       "works": [
+        "./furry-16.webp",
         "./furry-15.webp",
         "./furry-01.webp",
         "./furry-02.webp",
